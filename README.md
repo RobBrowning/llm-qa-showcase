@@ -130,7 +130,7 @@ npm run eval:defects  # defect matrix -> results/defect-matrix.md
 
 - [x] MVP: chatbot, five layers, seeded defects, CI with cached models
 - [x] First full CI run, and round 2: fix the bot one change at a time (PR #1)
-- [ ] Next hold-out set, graded by the judge as well as keywords
+- [x] Next hold-out set, graded by the judge as well as keywords
 - [ ] More unanswerable examples to widen the evidence for the relevance threshold
 - [ ] Ruleset on main to match the twins: required checks, resolved threads, squash only
 - [ ] Case study: classic automation and the qa-toolkit verifier testing this bot together, with measured outcomes
