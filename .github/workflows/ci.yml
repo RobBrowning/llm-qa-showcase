@@ -112,8 +112,9 @@ jobs:
       - run: npm run test:holdout
         id: holdout
         continue-on-error: true
+      # Through the escaping helper: a raw comma in a title cuts it short (issue #2).
       - if: steps.holdout.outcome == 'failure'
-        run: echo "::warning title=hold-out (report-only, ADR 0012)::Some hold-out questions failed. See the run summary and report."
+        run: npx tsx scripts/annotate.ts warning "hold-out (report-only, ADR 0012)" "Some hold-out questions failed. See the run summary and report."
       - uses: actions/upload-artifact@v6
         if: ${{ !cancelled() }}
         with:
